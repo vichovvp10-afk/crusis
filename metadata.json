@@ -1,0 +1,6 @@
+{
+  "name": "Crucis",
+  "description": "Plataforma católica interactiva con historias de Jesús y los Santos, rutas geográficas, calendario litúrgico, rezo del Santo Rosario, noticias y red de oración.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

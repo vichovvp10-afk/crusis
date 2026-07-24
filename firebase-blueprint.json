@@ -1,0 +1,52 @@
+{
+  "entities": {
+    "users": {
+      "title": "users",
+      "description": "User profiles for the prayer network",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "displayName": { "type": "string" },
+        "email": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "bio": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "email"]
+    },
+    "intentions": {
+      "title": "intentions",
+      "description": "Prayer intentions submitted by users",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "authorUid": { "type": "string" },
+        "authorName": { "type": "string" },
+        "authorAvatar": { "type": "string" },
+        "intentionText": { "type": "string" },
+        "category": { "type": "string" },
+        "candlesLitCount": { "type": "number" },
+        "litByUids": { "type": "array", "items": { "type": "string" } },
+        "moderationStatus": { "type": "string" },
+        "flaggedCount": { "type": "number" },
+        "flaggedByUids": { "type": "array", "items": { "type": "string" } },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["authorUid", "authorName", "intentionText", "category", "moderationStatus"]
+    },
+    "friendships": {
+      "title": "friendships",
+      "description": "Friendships and friend requests between users",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "user1Uid": { "type": "string" },
+        "user2Uid": { "type": "string" },
+        "status": { "type": "string" },
+        "requestedBy": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["user1Uid", "user2Uid", "status", "requestedBy"]
+    }
+  }
+}
